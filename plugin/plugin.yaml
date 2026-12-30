@@ -1,0 +1,8 @@
+name: mc-wiki
+version: 0.1.0
+description: 群聊里查 MC 资料的只读通道：Wiki 原文、反编译源码、版本更新公告
+author: Hermes Agent + 老大 2026-10-31
+platforms:
+  - linux
+provides_tools:
+  - mc_wiki
