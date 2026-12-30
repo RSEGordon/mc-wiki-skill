@@ -21,6 +21,16 @@ description: >-
 
 ChromaDB + 9 个反编译源码版本 + 本地 Wiki 副本（57K+ 页）—— 老板专属的离线 MC 知识库。
 
+## 安装（拿到这份 skill 的人）
+
+这份正文只有查证流程和模板，数据全在本地，不入库。完整文件（skill、references、mc_wiki 插件、查证与建库脚本）在仓库里：https://github.com/RSEGordon/mc-wiki-skill
+
+- `skill/` → 放进助手的技能目录（Hermes 是 `~/.hermes/skills/minecraft-wiki/`）
+- `plugin/` + `lib/tool_result_text.py` → Hermes 插件目录（`~/.hermes/plugins/mc-wiki/`、`~/.hermes/lib/`），重启 gateway 生效
+- `scripts/*.py` → `~/.hermes/bin/`；`scripts/build/` 是建库和增量更新用的
+- 数据源清单和各项路径见 README。查 ChromaDB 要用带 chromadb + sentence-transformers 的 venv python
+- 下文里的 `~/桌面/MinecraftFile`、`/home/rsegordon/...` 是作者机器上的约定路径，按自己机器的布局改
+
 ## 题目 → 走哪节（先看这张表）
 
 | 题目 | 入口 |
